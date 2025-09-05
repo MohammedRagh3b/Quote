@@ -1,0 +1,46 @@
+
+body{
+    margin: 0;
+
+}
+
+*{
+    box-sizing: border-box;
+}
+
+    div {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1 {
+    font-size: 80px;
+    font-family: Impact;
+    margin-bottom: 0;
+}
+
+button {
+    width: 250px;
+    height: 80px;
+    background-color: blue;
+    color: white;
+}
+
+p{
+    font-size: 35px;
+}
+
+button:hover{
+    background-color: green;
+}
+#quoteOutput{
+    
+    max-width: 700px;
+    text-align: center;
+}
+
+#authorOutput{
+    margin-top: 0;
+}
